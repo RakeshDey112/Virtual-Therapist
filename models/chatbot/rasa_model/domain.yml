@@ -1,0 +1,7 @@
+intents:
+- greet
+- report_symptom
+- request_help
+responses:
+  utter_greet:
+  - text: "Hello, I'm here to help. How are you feeling today?"

@@ -1,0 +1,61 @@
+# Python & Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.pyo
+
+# Node & Frontend Build
+**/node_modules/
+frontend/dist/
+frontend/build/
+.dist/
+dist/
+build/
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment Secrets & Config
+.env
+*.env
+backend/.env
+!.env.example
+!backend/.env.example
+
+# Large Datasets & Processed Binary Artifacts (>100MB exceeds GitHub limits)
+data/raw/FER2013/
+data/raw/AffectNet/
+data/processed/*.npy
+!data/processed/.gitkeep
+
+# Logs & Temporary Files
+backend/logs/*.log*
+logs/
+*.log
+
+# Editor & IDE Directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing & Caches
+.pytest_cache/
+.coverage
+htmlcov/
+.cache

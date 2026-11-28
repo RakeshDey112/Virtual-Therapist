@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen text-gray-800;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3 px-6 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-primary-600 font-semibold py-3 px-6 rounded-lg border-2 border-primary-600 transition-all duration-200;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-lg p-6 transition-all duration-200 hover:shadow-xl;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition-all;
+  }
+}
+
+.webcam-container {
+  @apply relative rounded-xl overflow-hidden shadow-lg;
+}
+
+.emotion-indicator {
+  @apply absolute top-4 right-4 bg-black/50 backdrop-blur-sm text-white px-3 py-1 rounded-full text-sm font-medium;
+}
+
+.question-option {
+  @apply w-full text-left p-4 rounded-lg border-2 transition-all duration-200 hover:border-primary-400 hover:bg-primary-50;
+}
+
+.question-option.selected {
+  @apply border-primary-600 bg-primary-100 text-primary-800;
+}
+
+.severity-none { @apply bg-green-100 text-green-800 border-green-300; }
+.severity-mild { @apply bg-yellow-100 text-yellow-800 border-yellow-300; }
+.severity-moderate { @apply bg-orange-100 text-orange-800 border-orange-300; }
+.severity-severe { @apply bg-red-100 text-red-800 border-red-300; }
+
+.chat-bubble {
+  @apply max-w-[80%] p-4 rounded-2xl;
+}
+
+.chat-bubble.user {
+  @apply bg-primary-600 text-white ml-auto rounded-br-sm;
+}
+
+.chat-bubble.assistant {
+  @apply bg-gray-100 text-gray-800 mr-auto rounded-bl-sm;
+}
+
+@keyframes typing {
+  0%, 60%, 100% { opacity: 0; }
+  30% { opacity: 1; }
+}
+
+.typing-indicator span {
+  animation: typing 1.4s infinite;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+  animation-delay: 0.4s;
+}

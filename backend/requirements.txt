@@ -1,0 +1,34 @@
+# FastAPI & server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# DB
+pymongo
+motor
+
+# Environment management
+python-dotenv
+
+# Security / Auth
+python-jose[cryptography]
+passlib[bcrypt]
+
+# ML / DL
+numpy
+pandas
+scikit-learn
+opencv-python
+tensorflow
+joblib
+
+# Google AI Studio / Gemini
+google-generativeai==0.4.0
+
+# Utils
+pydantic
+python-dateutil
+requests
+
+# Logging
+rich
